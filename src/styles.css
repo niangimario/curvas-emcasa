@@ -1,0 +1,72 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-success: var(--success);
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: #fff8fb;
+  --foreground: #30151f;
+  --card: #ffffff;
+  --card-foreground: #30151f;
+  --primary: #d81b60;
+  --primary-foreground: #ffffff;
+  --secondary: #fde8f1;
+  --secondary-foreground: #522133;
+  --muted: #fff0f6;
+  --muted-foreground: #6b4b58;
+  --accent: #f59e0b;
+  --accent-foreground: #30151f;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #f3c5d7;
+  --input: #f3c5d7;
+  --ring: #d81b60;
+  --gold: #f59e0b;
+  --success: #16a34a;
+
+  --gradient-hero: linear-gradient(135deg, #fff0f7, #ffd6e7);
+  --gradient-primary: linear-gradient(135deg, #be185d, #881337);
+  --gradient-gold: linear-gradient(135deg, #fbbf24, #d97706);
+  --shadow-soft: 0 10px 40px -10px rgba(136, 19, 55, 0.35);
+  --shadow-glow: 0 0 60px -10px rgba(190, 24, 93, 0.5);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3 { font-family: var(--font-display); }
+}
